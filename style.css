@@ -1,0 +1,160 @@
+*{
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+
+.block{
+    display: block;
+}
+
+body{
+    background-color: darkolivegreen;
+    min-width: 500px;
+}
+
+main, footer {
+    background-color:#ffffff;
+}
+
+header{
+    background-color: #111111;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+}
+
+aside, nav{
+    background-color: #888888;
+}
+
+nav ol{
+    list-style-type: none;
+    text-align: center;
+    background-color: grey;
+}
+
+nav li{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid black;
+}
+
+nav li:first-child{
+    border-top:1px solid black;
+}
+
+main {
+    padding:5%;
+}
+
+
+aside{
+    text-align: center;
+}
+
+main img{
+    width: 80%;
+    margin: 25px;
+}
+
+aside>img{
+    width: 300px;
+    margin: 25px;
+}
+
+footer{
+    border-top: 1px solid black;
+    padding-top: 1em;
+    padding-bottom: 1em;
+    text-align: center;
+}
+
+h2{
+    color: darkgreen;
+}
+
+@media only screen and (min-width:680px) {
+    body{
+        display: grid;
+        grid-template-areas:
+        "head head"
+        "nav nav"
+        "main aside"
+        "footer footer";
+        grid-template-columns: 1fr 1fr;
+        
+    }
+
+    header{
+        grid-area: head;
+    }
+
+    nav{
+        grid-area: nav;
+    }
+
+    nav ol{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        list-style-type: none;
+    }
+
+    nav li{
+        border: none;
+    }
+
+    nav li:first-child{
+        border: none;
+    }
+
+    main{
+        grid-area: main;
+    }
+
+    main img{
+        width: 80%;
+    }
+
+    aside{
+        grid-area: aside;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    aside>img{
+        width: 200px;
+    }
+
+    footer{
+        grid-area: footer;
+    }
+}
+
+@media only screen and (min-width:1024px) {
+    body{
+        
+        display: grid;
+        grid-template-areas:
+            "head head head"
+            "nav main aside"
+            "footer footer footer";
+        grid-template-columns: 150px 2fr 1fr;
+        width: 80%;
+        margin: auto;
+    }
+    nav ol, nav li{
+        display: block;
+    }
+
+    main img{
+        width: 80%;
+    }
+
+    aside > img{
+        width: 300px;
+    }
+}

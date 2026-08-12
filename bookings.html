@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Bookings | Juniper Pet Hotel</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="favicon.ico" type="image.png">
+    </head>
+    <body>
+        <header>
+            <img src="assets/icon-placeholder.png" alt="Juniper Pet Hotel logo" width="120px" height="100px">
+            <h1>Juniper Pet Hotel</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="bookings.html">Bookings</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+        </nav>
+        <main>
+            <h2>Book a reservation today!</h2>
+            <p>Looking to keep your pet somewhere safe and caring while you're away? You've come to the right place! Juniper Pet Hotel is more than happy to care for your furry friends in your absence! Simply fill out the required information to plan a reservation, and we'll ensure the comfort of your pet's visit!</p>
+            <form action="get">
+                <fieldset id="owner-info">
+                    <legend>Owner Information</legend>
+                    <label class="block" for="owner-fname">Full Name:</label>
+                    <input type="text" name="owner-fname" id="owner-fname" placeholder="John Smith">
+                    <label class="block" for="owner-email">E-mail Address:</label>
+                    <input type="email" name="owner-email" id="owner-email" placeholder="name@example.com">
+                    <label class="block" for="phone-num">Phone Number:</label>
+                    <input type="tel" id="phone-num" name="telephone">
+                </fieldset>
+                <fieldset id="pet-info">
+                    <legend>Pet Information</legend>
+                    <label class="block" for="pet-name">Pet Name</label>
+                    <input type="text" name="pet-name" id="pet-name" placeholder="Rufus">
+                    <p>Pet Type</p>
+                    <input type="radio" name="pet-type" id="cat"><label for="cat">Cat</label>
+                    <input type="radio" name="pet-type" id="dog"><label for="dog">Dog</label>
+                    <input type="radio" name="pet-type" id="hamster"><label for="hamster">Hamster</label>
+                    <label class="block" for="year">Pet Age:</label>
+                    <input type="number" id="pet-age" min="0" required>
+                    <label class="block" for="rooms">Room Type:</label>
+                    <select name="rooms" id="rooms">
+                        <option value="junior">Junior</option>
+                        <option value="queen">Queen</option>
+                        <option value="king">King</option>
+                    </select>
+                    <label class="block" for="notes">Pet Notes:</label>
+                    <textarea name="notes" id="notes" rows="10" cols="90" placeholder="Does your pet suffer from any conditions, or is there anything else you would like us to know about them?"></textarea>
+                </fieldset>
+                <fieldset id="booking-info">
+                    <legend>Booking Information</legend>
+                    <label class="block" for="checkin-date">Check-in Date</label>
+                    <input type="date" id="checkin-date" value="2025-01-01">
+                    <label class="block" for="checkout-date">Check-out Date</label>
+  <input type="date" id="checkout-date" value="2025-01-02">
+                </fieldset>
+                <fieldset>
+                    <legend>Form Submission</legend>
+                    <input type="submit" id="Submit" value="Submit Form">
+                    <input type="reset" id="Reset" value="Reset Form">
+                </fieldset>
+            </form>
+        </main>
+        <aside>
+            <img src="assets/handsome-young-cheerful-man-with-arms-crossed.jpg" alt="handsome young cheerfull man with arms handsome-young-cheerful-man-with-arms-crossed">
+            <p>Phone: (647) 888-5555</p>
+            <p>Email: <a href="mailto:rhall1@juniperpethotel.ca">rhall1@juniperpethotel.ca</a></p>
+        </aside>
+        <footer>Copyright © 2025</footer>
+    </body>
+</html>
